@@ -1,0 +1,302 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.text{
+   background-color: #EAFFFF;
+   padding: 20px 0px 20px 0px;
+   color: blueviolet;
+
+   h1{
+    text-align: center;
+   }
+}
+
+.mycard{
+
+  margin: 20px;
+     height: 100px;
+  width: 100px;
+  background-color: red;
+  
+  position: relative;
+   animation: movingBox 3s linear infinite 0s alternate-reverse;
+
+}
+
+@keyframes movingBox {
+  0% {
+    top: 0px;
+    left: 0px;
+  }
+  25% {
+    left: 280px;
+    top: 0px;
+       background-color: blue;
+  }
+  50% {
+    top: 280px;
+    left: 280px;
+    border-radius: 50%;
+ 
+   
+  }
+  75% {
+    top: 280px;
+    left: 0px;
+    background-color: yellow;
+  }
+  100% {
+    top: 0px;
+    left: 0px;
+  }
+}
+
+.secondcard{
+margin: 0px 20px;
+      height: 100px;
+  width: 100px;
+  background-color: blue;
+  
+  position: relative;
+   animation: rotatebox 0.8s linear infinite 0s alternate ;
+}
+
+@keyframes rotatebox{
+    0%{
+        left: 0px;
+        bottom: 0px;
+       
+    }
+    100%{
+        left: 600px;
+        bottom: 0px;
+        background-color: red;
+        border-radius: 50%;
+         transform: rotate(2turn) ;
+    }
+}
+
+#loader{
+    padding: 200px  0px 200px 0px ;
+    background-color: #D1FFFF;
+
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.oneloader{
+  height: 100px;
+  width: 100px;
+border: 10px solid;
+border-radius: 50%;
+border-color: #0000EE transparent #0000EE transparent;
+  position:relative;
+  animation: oneloader 1s linear 0s infinite normal ;
+}
+
+@keyframes oneloader {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.doubleloader{
+  height: 100px;
+  width: 100px;
+border: 10px solid;
+border-radius: 50%;
+border-color: #0000EE #0000EE #0000EE transparent;
+  position:relative;
+  animation: doubleloader 0.5s linear 0s infinite normal ;
+}
+
+@keyframes doubleloader {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.loaders{
+  height: 100px;
+  width: 100px;
+border: 10px solid;
+border-radius: 50%;
+border-color: #33FF00 transparent #33FF00  transparent;
+  position:relative;
+  animation: loaders 0.5s linear 0s infinite alternate ;
+}
+
+@keyframes loaders {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.music{
+     
+    display: flex;
+  justify-content: center;
+  gap: 8px;
+
+}
+
+#column{
+   height: 50px;
+  width: 8px;
+
+}
+
+.column1{
+   background-color: red;
+ animation: scalebox 1s linear infinite alternate;
+
+}
+.column2{
+   background-color: blue;
+    animation: scalebox 1s linear infinite 0.2s alternate;
+
+}
+.column3{
+  background-color: green;
+   animation: scalebox 1s linear infinite 0.4s alternate;
+
+}
+.column4{
+  background-color: purple;
+   animation: scalebox 1s linear infinite 0.6s alternate;
+
+}
+.column5{
+  background-color: orangered;
+   animation: scalebox 1s linear infinite 0.8s alternate;
+
+}
+
+@keyframes scalebox {
+  0% {
+    transform: scaleY(0);
+  }
+  100% {
+    transform: scaleY(2);
+  }
+}
+
+.irctc-red{
+     height: 180px;
+  width: 180px;
+  border: 8px solid;
+  border-color: rgb(255, 0, 0) transparent transparent transparent;
+ 
+  border-radius: 50%;
+
+  animation: irctcloader 3s linear infinite;
+
+}
+
+.irctc-blue{
+    height: 150px;
+  width: 150px;
+  border: 8px solid;
+  border-color: blue transparent transparent transparent;
+ 
+  border-radius: 50%;
+    animation: irctcloader 3s linear infinite;
+  
+}
+
+.irctc-green{
+    height: 120px;
+  width: 120px;
+  border: 8px solid;
+  border-color: green transparent transparent transparent ;
+  margin-top: 5px;
+  border-radius: 50%;
+   animation: irctcloader 3s linear infinite;
+  
+}
+
+@keyframes irctcloader {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.youtube-section{
+    padding: 50px;
+    background-color: #D1FFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.youtube {
+  height: 150px;
+  width: 150px;
+
+  background-color: rgb(190, 173, 173);
+  border-radius: 50%;
+  position: relative;
+}
+
+.border1 {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  border: 8px solid red;
+  border-radius: 50%;
+   animation: scaleborder 3s linear infinite;
+}
+.border2 {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  border: 8px solid rgb(255, 0, 0);
+  border-radius: 50%;
+    animation: scaleborder 3s linear infinite 1.5s;
+}
+
+
+.yt-box {
+  height: 100%;
+  width: 100%;
+  background-color: red;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trangle {
+  height: 40%;
+  width: 40%;
+  background-color: white;
+  clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+  position: relative;
+  left: 8px;
+}
+
+@keyframes scaleborder {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
